@@ -5,5 +5,8 @@
     "chai": "^6.0.1",
     "mocha": "^11.7.2",
     "supertest": "^7.1.4"
+  },
+  "devDependencies": {
+    "dotenv": "^17.2.2"
   }
 }
